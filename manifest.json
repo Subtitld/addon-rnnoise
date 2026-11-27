@@ -1,7 +1,7 @@
 {
   "manifest_version": 1,
   "id": "rnnoise",
-  "version": "26.11.2",
+  "version": "26.11.3",
   "display_name": "RNNoise (offline speech cleanup)",
   "summary": "Xiph's RNNoise keeps the voice of a video and takes out steady noise (hum, hiss, fans, wind, traffic) as the background, offline, on the CPU, in a small fraction of the time the video plays. Tiny: the 11 MB model is in the add-on. Made for noise, not music: for a voice over music, use HTDemucs.",
   "author": "Subtitld",
